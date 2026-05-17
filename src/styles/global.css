@@ -1,0 +1,30 @@
+:root {
+  --bg: #0F1B2D;
+  --surf: #172539;
+  --ink: #F4ECDD;
+  --mute: #7E8AA3;
+  --accent: #E8A020;
+  --accent-ink: #0F1B2D;
+  --radius: 14px;
+  --radius-lg: 22px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+
+body {
+  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background 0.25s, color 0.25s;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--accent) 60%, transparent);
+  color: var(--accent-ink);
+}
+
+button { font: inherit; color: inherit; }
